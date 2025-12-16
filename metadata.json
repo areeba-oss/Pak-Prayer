@@ -1,0 +1,7 @@
+{
+  "name": "PakPrayer Alarms",
+  "description": "Automated prayer timings and alarms for Pakistan, enhanced with daily wisdom from Gemini.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
